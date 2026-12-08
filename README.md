@@ -10,14 +10,20 @@ Task Scheduler or a Digital Employee Experience (DEX) platform such as Nexthink.
 
 ## About me
 
-I'm **Sanket Gurav**, an Infrastructure Support & Automation Engineer with 5 years of IT
-experience in endpoint support, Windows troubleshooting, incident management and PowerShell
-automation. I work hands-on with Nexthink (Finder, Investigations, Dashboards, Campaigns and
-Remote Actions) to find device issues before users raise tickets, and I write PowerShell
-remediations so those issues fix themselves.
+I'm **Sanket Gurav**, an Infrastructure & Application Development Engineer with 5 years of IT
+experience across server and endpoint infrastructure and desktop application development.
+I manage Windows servers and load balancing, build desktop applications, and automate admin
+work with PowerShell and Python. I query data with SQL and NQL, and I work hands-on with
+Nexthink (Finder, Investigations, Dashboards and Remote Actions) to find device issues before
+users raise tickets, then write PowerShell remediations so those issues fix themselves.
 
-This repo shows that work in code. Everything here is written from scratch for this portfolio
-and is generic: no company names, user names, paths or credentials.
+This repo is the public, PowerShell side of that work: self-healing Remote Actions for disk
+cleanup, cache clearing and service restarts, plus scheduled health and software reports.
+Everything here is written from scratch for this portfolio and is generic: no company names,
+user names, paths or credentials.
+
+**Core skills:** PowerShell · Python · SQL · NQL · Nexthink · Windows Server · Load Balancing ·
+Active Directory · Microsoft 365 · System Architecture · ITIL
 
 ## Scripts
 
