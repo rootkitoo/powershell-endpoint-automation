@@ -10,24 +10,35 @@ Task Scheduler or a Digital Employee Experience (DEX) platform such as Nexthink.
 
 ## About me
 
-I'm **Sanket Gurav**, an Automation & Application Development Engineer with 5 years of IT
+I'm **Sanket Gurav**, an **Automation & Application Development Engineer** with 5 years of IT
 experience, specialising in PowerShell and Python automation, desktop application development,
-and SQL and NQL querying, backed by hands-on infrastructure experience. I built the User and
-Admin desktop applications for a complete Employee Management System, manage servers and load
-balancing, and use Nexthink (Finder, Investigations, Dashboards and Remote Actions) to find
-device issues before users raise tickets, then write PowerShell remediations so those issues
-fix themselves.
+and SQL and NQL querying, backed by hands-on infrastructure experience. I built User and Admin
+desktop applications for a complete Employee Management System, working across architecture,
+development and deployment. I manage servers and load balancing in my current organisation,
+with strong system-level knowledge of Windows environments, and use Nexthink for Digital
+Employee Experience (DEX) monitoring and remediation.
 
-This repo is the public, PowerShell side of that work: self-healing Remote Actions for disk
-cleanup, cache clearing and service restarts, plus scheduled health and software reports.
+**Key highlights**
+
+- 5 years of experience in automation and desktop application development, with infrastructure support.
+- Built User and Admin desktop applications for a full Employee Management System.
+- Manage servers and load balancing, with solid system architecture knowledge.
+- Strong automation with PowerShell and Python; data querying with SQL and NQL.
+- Hands-on with Nexthink Finder, Investigations, Dashboards and Remote Actions.
+
+| Level | Area | Skills |
+|---|---|---|
+| Primary | Automation & Scripting | PowerShell, Python, Task Scheduler, Script-based Remediation, Self-healing Automation, JSON |
+| Primary | Application Development | Desktop Application Development, Python, TypeScript, JavaScript, HTML, CSS, REST APIs, Git, System & Application Architecture |
+| Primary | Database & Query | SQL, NQL (Nexthink Query Language) |
+| Secondary | Infrastructure & Servers | Windows Server, Server Management, Load Balancing, Active Directory, Windows 10/11, Microsoft 365 |
+| Secondary | DEX & Monitoring | Nexthink (Finder, Investigations, Dashboards, Campaigns, Remote Actions, Alerts), Endpoint Monitoring |
+| Secondary | ITSM & Process | Incident, Problem and Change Management (ITIL), Ticketing Tools, SLA Management, SOP & KB Documentation |
+
+This repo is the public, PowerShell side of that work: self-healing Nexthink Remote Actions for
+disk cleanup, cache clearing and service restarts, plus scheduled health and software reports.
 Everything here is written from scratch for this portfolio and is generic: no company names,
 user names, paths or credentials.
-
-**Primary skills:** PowerShell · Python · SQL · NQL · Desktop application development ·
-System & application architecture
-
-**Secondary skills:** Nexthink · Windows Server · Load Balancing · Active Directory ·
-Microsoft 365 · ITIL
 
 ## Scripts
 
